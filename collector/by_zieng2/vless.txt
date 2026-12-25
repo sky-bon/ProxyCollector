@@ -1,4 +1,4 @@
-# Обновлено: 2026-12-25 17:01:07 UTC
+# Обновлено: 2026-12-25 22:27:04 UTC
 # Исходный URL: https://github.com/zieng2/wl/raw/refs/heads/main/vless.txt
 # Автоматическая синхронизация из githubmirror (каждый час)
 #
